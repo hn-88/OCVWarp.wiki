@@ -14,3 +14,6 @@ Some known good combinations are
 .mov with MJPEG - large file with high quality 
 
 Or you can just choose `NULL` in the [ini file](https://github.com/hn-88/OCVWarp/blob/master/build/OCVWarp.ini) for the fourcc, the output file will then have the same fourcc as the input file. 
+
+### Audio dubbing
+Currently, OCVWarp does not support audio. The output video will not have an audio stream. You can dub audio using many tools like [ffmpeg](https://www.google.com/search?q=dub+audio+without+recompression+with+ffmpeg)
