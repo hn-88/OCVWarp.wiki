@@ -1,7 +1,9 @@
-###Keyboard shortcuts
+### Keyboard shortcuts
+
 The keyboard shortcuts available are listed at the bottom of the [readme](https://github.com/hn-88/OCVWarp/blob/master/README.md).
 
-###Codecs and formats
+### Codecs and formats
+
 The possible fourcc values (indicating output codecs) are listed at [fourcc.txt.](https://github.com/hn-88/OCVWarp/blob/master/build/fourcc.txt) Not all fourccs are supported on all containers (formats). For example, XVID is poorly supported on .mov files. And so on. Since ffmpeg is used by the backend, `ffmpeg -formats` will give you some idea of the supported formats, if you have [ffmpeg](http://ffmpeg.org) installed. 
 
 The [Matroska container](https://en.wikipedia.org/wiki/Matroska) (.mkv) generally supports most codecs or fourccs.
