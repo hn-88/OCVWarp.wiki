@@ -1,0 +1,6 @@
+In case you wish to build your own OCVWarp binaries, the following may be of use. 
+
+1. OCVWarp works with [OpenCV's 3.4 branch](https://github.com/opencv/opencv/branches). Not with 2.4, not with 4.x branch.  
+2. On Ubuntu and similar distributions, the [travis yml](https://github.com/hn-88/OCVWarp/blob/master/.travis.yml) file has all the steps needed to install dependencies, OpenCV and build OCVWarp.  
+3. On Windows, the pre-built OpenCV libraries don't seem to have ffmpeg support. So, it is not recommended to directly follow the [appveyor yml file](https://github.com/hn-88/OCVWarp/blob/master/appveyor.yml). Instead, building a set of OpenCV dlls with ffmpeg support, and then building OCVWarp, would be the way to go.  The vcxproj files may need small modifications based on your OpenCV paths. OCVWarp is known to **NOT** work out of the boxVisual Studio 19, but works OK with Visual Studio 15 community edition.     
+4. Building using MingGW on Windows has the advantage of not needing Visual Studio, and is documented [here.](https://hnsws.blogspot.com/2020/04/building-opencv-349-windows-32-bit.html)
