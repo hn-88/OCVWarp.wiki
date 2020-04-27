@@ -1,9 +1,9 @@
 OCVWarp warps images and videos for planetarium fulldome display. It uses the [OpenCV library](https://opencv.org/), hence the name.
 
 ## Usage
-Download Windows or Linux binaries from the [Releases](https://github.com/hn-88/OCVWarp/releases) tab. You can directly double-click on the executable and allow it to run. But if you run it this way, you may not be able to see error messages, if any. Basic usage information is given in the [readme](https://github.com/hn-88/OCVWarp/blob/master/README.md).
+Download the latest Windows or Linux binaries from the [Releases](https://github.com/hn-88/OCVWarp/releases) tab. You will need to get the ini file and the map file also, and additional dlls in case of Windows, and put them in the same directory as the executable. These are available in some releases, for example [v2.00](https://github.com/hn-88/OCVWarp/releases/tag/v2.00). You can directly double-click on the executable and allow it to run. But if you run it this way, you may not be able to see error or informational messages, if any. Basic usage information is given in the [readme](https://github.com/hn-88/OCVWarp/blob/master/README.md).
 
-For seeing error messages, it is advisable to run from a terminal or command prompt, as follows.
+For seeing error messages and information such as frame number and frame-rate of processing, it is advisable to run from a terminal or command prompt, as follows.
 
 ### On Windows
 1. [Open a terminal](https://www.google.com/search?q=how+to+open+cmd+on+windows)
