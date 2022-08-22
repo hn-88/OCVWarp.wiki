@@ -20,6 +20,15 @@ Currently, OCVWarp does not support audio. The output video will not have an aud
 
 ### Angles used for mapping
 The current angles used are such that during the Fisheye to Equirectangular (360) conversion, the 0 to 90 degrees comes at the right extreme of the image, as shown using [Paul's fulldome test pattern](http://paulbourke.net/dome/testpattern/) below - the fulldome test pattern
+
  ![Paul's fulldome test pattern](https://github.com/hn-88/OCVWarpWikiImages/blob/master/Paul1080.jpg?raw=true)
+
 is mapped to the Equirectangular image below by [transform type 3](https://github.com/hn-88/OCVWarp/wiki/Transform-types/) when anglex and angley are set to zero:
+
  ![Paul's fulldome test pattern after transform type 3](https://github.com/hn-88/OCVWarpWikiImages/blob/master/Paul1080-360-0x-0y.jpg?raw=true)
+
+Unfortunately, doing the reverse transform using [transform type 1](https://github.com/hn-88/OCVWarp/wiki/Transform-types/), again with anglex=angley=0, results in an image which is left-right mirrored as below. Probably this is an issue and must be fixed.
+
+ ![Paul's fulldome test pattern after transform type 3 and then transform 1](https://github.com/hn-88/OCVWarpWikiImages/blob/master/Paul360-0x-0yF.jpg?raw=true)
+
+ 
