@@ -17,3 +17,9 @@ Or you can just choose `NULL` in the [ini file](https://github.com/hn-88/OCVWarp
 
 ### Audio dubbing
 Currently, OCVWarp does not support audio. The output video will not have an audio stream. You can dub audio using many tools like [ffmpeg](https://www.google.com/search?q=dub+audio+without+recompression+with+ffmpeg)
+
+### Angles used for mapping
+The current angles used are such that during the Fisheye to Equirectangular (360) conversion, the 0 to 90 degrees comes at the right extreme of the image, as shown using [Paul's fulldome test pattern](http://paulbourke.net/dome/testpattern/) below - the fulldome test pattern
+ ![Paul's fulldome test pattern](https://github.com/hn-88/OCVWarpWikiImages/blob/master/Paul1080.jpg?raw=true)
+is mapped to the Equirectangular image below by [transform type 3](https://github.com/hn-88/OCVWarp/wiki/Transform-types/) when anglex and angley are set to zero:
+ ![Paul's fulldome test pattern after transform type 3](https://github.com/hn-88/OCVWarpWikiImages/blob/master/Paul1080-360-0x-0y.jpg?raw=true)
