@@ -4,7 +4,7 @@ The keyboard shortcuts available are listed at the bottom of the [readme](https:
 
 ### Command-line support and image sequences
 
-Starting with version 3.10, command-line arguments are supported - exactly three file paths should be supplied, in the correct order. This enables image sequences also to be used for input or output, if arguments are supplied in the correct syntax.
+Starting with version 3.10, command-line arguments are supported - exactly three file paths should be supplied, in the correct order - ini file first, the input path next, and output path third. This enables image sequences also to be used for input or output, if arguments are supplied in the correct syntax.
 
 Examples:
 
