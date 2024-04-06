@@ -2,6 +2,18 @@
 
 The keyboard shortcuts available are listed at the bottom of the [readme](https://github.com/hn-88/OCVWarp/blob/master/README.md).
 
+### Command-line support and image sequences
+
+Starting with version 3.10, command-line arguments are supported - exactly three file paths should be supplied, in the correct order. This enables image sequences also to be used for input or output, if arguments are supplied in the correct syntax.
+
+Examples:
+
+```
+ocvwarp.exe "c:\Downloads\ocvwarp.ini" "c:\Downloads\input.mp4" "c:\Downloads\output.mp4" 
+"OCVWarp-3.10-x64Win10" OCVWarp.ini "C:\Users\user\Downloads\img%03d.jpg" "C:\Users\user\Downloads\imgW%03d.jpg"
+(works if fourcc is set to NULL or mjpg in the ini file)
+```
+
 ### Codecs and formats
 
 The possible fourcc values (indicating output codecs) are listed at [fourcc.txt.](https://github.com/hn-88/OCVWarp/blob/master/build/fourcc.txt) Not all fourccs are supported on all containers (formats). For example, XVID is poorly supported on .mov files. And so on. Since ffmpeg is used by the backend, `ffmpeg -formats` will give you some idea of the supported formats, if you have [ffmpeg](http://ffmpeg.org) installed. 
