@@ -11,8 +11,14 @@ Examples:
 ```
 ocvwarp.exe "c:\Downloads\ocvwarp.ini" "c:\Downloads\input.mp4" "c:\Downloads\output.mp4" 
 "OCVWarp-3.10-x64Win10" OCVWarp.ini "C:\Users\user\Downloads\img%03d.jpg" "C:\Users\user\Downloads\imgW%03d.jpg"
-(works if fourcc is set to NULL or mjpg in the ini file)
+(works if fourcc is set to NULL or mjpe in the ini file)
 ```
+
+### Caveats for image sequences
+
+Starting with version 4.00, image sequences are supported via the UI also. Just choose one file of the image sequence, and OCVWarp will automatically create the required syntax like img_**%02d**.jpg for files like img_00.jpg, img_01.jpg, img_02.jpg, etc. But the automatic syntax change in OCVWarp only supports image sequences with zero-padded numbering - only sequences like img_**%02d**.jpg and not those like img_**%2d**.jpg.
+
+If the image sequence has missing files, or the sequence is not numbered with single number increments, the program is likely to fail. In general, the [formats supported by OpenCV's VideoCapture class](https://docs.opencv.org/4.3.0/d8/dfe/classcv_1_1VideoCapture.html#ac4107fb146a762454a8a87715d9b7c96) should be OK when supplied as command-line arguments. 
 
 ### Codecs and formats
 
