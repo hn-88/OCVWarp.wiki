@@ -22,7 +22,7 @@ If the image sequence has missing files, or the sequence is not numbered with si
 
 ### Codecs and formats
 
-The possible fourcc values (indicating output codecs) are listed at [fourcc.txt.](https://github.com/hn-88/OCVWarp/blob/master/build/fourcc.txt) Not all fourccs are supported on all containers (formats). For example, XVID is poorly supported on .mov files. And so on. Since ffmpeg is used by the backend, `ffmpeg -formats` will give you some idea of the supported formats, if you have [ffmpeg](http://ffmpeg.org) installed. 
+The possible fourcc values (indicating output codecs) are listed at [fourcc.txt.](https://github.com/hn-88/OCVWarp/blob/master/build/fourcc.txt) Not all fourccs are supported on all containers (formats). For example, XVID is poorly supported on .mov files. And so on. Since ffmpeg is used by the backend, `ffmpeg -formats` will give you some idea of the supported formats, if you have [ffmpeg](http://ffmpeg.org) installed. The [OpenCV documentation](https://docs.opencv.org/4.3.0/dd/d9e/classcv_1_1VideoWriter.html#ac3478f6257454209fa99249cc03a5c59) also points to this page for a [list of codecs and fourcc's](https://mp4ra.org/registered-types/codecs) ([Archived page](https://web.archive.org/web/20240316182418/https://mp4ra.org/registered-types/codecs)) when using ffmpeg as backend. 
 
 The [Matroska container](https://en.wikipedia.org/wiki/Matroska) (.mkv) generally supports most codecs or fourccs.
 
