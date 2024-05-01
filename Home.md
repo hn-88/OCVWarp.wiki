@@ -14,4 +14,5 @@ For seeing error messages and information such as frame number and frame-rate of
 1. Open a terminal, cd to the directory you have saved the AppImage in.
 2. Make the AppImage executable by `chmod +x OCVWarp-*.AppImage` in the terminal. 
 3. Run it with `./OCVWarp*AppImage`
+4. (In case there are errors, please install OpenCV's dependencies. The easiest way to do this on Ubuntu, for example, would be to install OpenCV using `sudo apt install libopencv-dev` )
 
