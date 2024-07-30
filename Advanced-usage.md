@@ -11,7 +11,7 @@ Examples:
 ```
 ocvwarp.exe "c:\Downloads\ocvwarp.ini" "c:\Downloads\input.mp4" "c:\Downloads\output.mp4" 
 "OCVWarp-3.10-x64Win10" OCVWarp.ini "C:\Users\user\Downloads\img%03d.jpg" "C:\Users\user\Downloads\imgW%03d.jpg"
-(works if fourcc is set to NULL or mjpe in the ini file)
+(works if fourcc is set to mjpe in the ini file)
 ```
 
 ### Caveats for image sequences
